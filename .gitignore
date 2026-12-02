@@ -1,0 +1,11 @@
+# Credenciais locais (copie de config.example.py)
+config.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema e IDEs
+.DS_Store
+.idea/
+.vscode/
